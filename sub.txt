@@ -1,0 +1,2 @@
+trojan://f8hTxCjaL9@ai.666006.best:2096?type=ws&security=tls&path=%2F&sni=ai.666006.best#美国-1
+trojan://KOv9G8lhKi@ai.622.pp.ua:2087?type=ws&security=tls&path=%2F&sni=ai.622.pp.ua#美国-2
